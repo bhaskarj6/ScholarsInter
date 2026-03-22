@@ -5,7 +5,7 @@ passlib
 onetimepass
 
 # Database
-sqlite3   # (built-in with Python, you don’t need to install separately)
+  # (built-in with Python, you don’t need to install separately)
 
 # Security
 bcrypt    # for password hashing
